@@ -1,3 +1,1 @@
-import { NotificationModule } from './notification/notification.module';
-
-export { NotificationModule };
+export { NotificationModule } from './notification/notification.module';
